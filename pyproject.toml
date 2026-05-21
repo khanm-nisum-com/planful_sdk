@@ -1,0 +1,52 @@
+[build-system]
+requires = [
+    "setuptools>=65",
+    "wheel>=0.38",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planful-sdk"
+version = "0.1.0"
+description = "Python client for Planful Structured Planning and Dynamic Planning APIs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Proprietary" }
+authors = [
+    { name = "Uzair Khan" },
+]
+keywords = [
+    "planful",
+    "sdk",
+    "dynamic-planning",
+    "structured-planning",
+    "api-client",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: Other/Proprietary License",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
+dependencies = [
+    "pandas>=2.2",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+excel = [
+    "openpyxl>=3.1",
+]
+
+[project.urls]
+Homepage = "https://www.planful.com"
+
+[tool.setuptools.packages.find]
+where = [".."]
+include = ["planful_sdk*"]
