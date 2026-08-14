@@ -47,6 +47,6 @@ excel = [
 [project.urls]
 Homepage = "https://www.planful.com"
 
-[tool.setuptools.packages.find]
-where = [".."]
-include = ["planful_sdk*"]
+[tool.setuptools]
+packages = ["planful_sdk", "planful_sdk.dynamic", "planful_sdk.structured", "planful_sdk.utils"]
+package-dir = {"planful_sdk" = "."}
